@@ -1,5 +1,15 @@
 [
     {
+        "title": "World of Wikimedia",
+        "url": "https://wow.jdlrobson.com/",
+        "description": "Your daily dose of Wikimedia content, also available as a Chrome extension [2026]"
+    },
+    {
+        "title": "Wikipedia Year in Review",
+        "url": "https://wikipediayir.jdlrobson.com/",
+        "description": "A tool for editors to analyze Wikipedia's annual activity in Spotify Wikipedia Wrapped style [2023]"
+    },
+    {
         "title": "wikipedia (desktop)",
         "path": "/wiki/Great_horned_owl?useskin=vector-2022",
         "url": "https://en.wikipedia.org/",
