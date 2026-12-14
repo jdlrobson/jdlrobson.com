@@ -70,6 +70,7 @@ const calculatePastSevenDays = ( log ) => {
     const refDate = weekAgo();
     return log.map((a) => {
         const x = a.match(/Added (-?[0-9]*) to exercise on (.*)$/);
+        if(!x) return 0;
         const mins = parseInt( x[1], 10 );
         const isRecent = new Date(x[2]) > refDate;
         return isRecent ? mins : 0;
